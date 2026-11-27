@@ -3,13 +3,6 @@
 
 **Resilient Privacy-Preserving Hybrid Intrusion Detection Framework for Smart City IoT Networks Facing Adversarial Threats**
 
-Official code for the paper submitted to *Information Technology and Control (ITC)*.
-
-> Sheikh Abdul Wahab†, Ayesha Saadia\*, Noshina Tariq†, Muhammad Rizwan Rashid Rana†
-> † Equal contribution · \* Corresponding author: ayeshasaadia23@gmail.com
-
----
-
 ## Overview
 
 Smart-city intrusion detectors must be accurate, learn without pooling raw traffic, and stay useful when an adversary perturbs inputs or tampers with model updates. This framework combines:
