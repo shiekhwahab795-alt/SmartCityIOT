@@ -83,17 +83,3 @@ All results go to Google Drive under `CMES_IoT_IDS_v3_full/results_v4/`. The `*_
 
 Python 3.10+, PyTorch, scikit-learn, XGBoost, LightGBM, pandas, numpy, scipy, matplotlib, cryptography (Ed25519; falls back to HMAC-SHA256 if missing).
 
-## Citation
-
-```bibtex
-@article{wahab2026resilientids,
-  title   = {Resilient Privacy-Preserving Hybrid Intrusion Detection Framework for
-             Smart City IoT Networks Facing Adversarial Threats},
-  author  = {Wahab, Sheikh Abdul and Saadia, Ayesha and Tariq, Noshina and Rana, Muhammad Rizwan Rashid},
-  year    = {2026}
-}
-```
-
-## Contact
-
-Ayesha Saadia: ayeshasaadia23@gmail.com
